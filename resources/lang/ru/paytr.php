@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'secure_payment' => 'Безопасная оплата',
+    'card_owner' => 'Держатель карты',
+    'card_owner_placeholder' => 'Имя и фамилия',
+    'card_number' => 'Номер карты',
+    'card_number_placeholder' => '0000 0000 0000 0000',
+    'expiry_month' => 'Месяц',
+    'expiry_month_placeholder' => 'MM',
+    'expiry_year' => 'Год',
+    'expiry_year_placeholder' => 'YY',
+    'cvv' => 'CVV',
+    'cvv_placeholder' => '000',
+    'pay_now' => 'Оплатить',
+    'payment_summary' => 'Сводка оплаты',
+    'order_number' => 'Номер заказа',
+    'amount' => 'Сумма',
+    'email' => 'Эл. почта',
+    'card_schema' => 'Платёжная схема',
+    'bank' => 'Банк',
+    'card_program' => 'Программа карты',
+    'secure_note' => 'Данные вашей карты передаются в PayTR по SSL. Окончательный статус заказа подтверждается в вашей системе после callback.',
+    'card_holder_preview' => 'Держатель',
+    'card_owner_preview_placeholder' => 'ПОЛНОЕ ИМЯ',
+    'expires_preview' => 'Срок действия',
+    'card_brand_default' => 'КАРТА',
+];

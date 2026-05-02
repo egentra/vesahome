@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'secure_payment' => 'Güvenli Ödeme',
+    'card_owner' => 'Kart Sahibi',
+    'card_owner_placeholder' => 'Ad Soyad',
+    'card_number' => 'Kart Numarası',
+    'card_number_placeholder' => '0000 0000 0000 0000',
+    'expiry_month' => 'Ay',
+    'expiry_month_placeholder' => 'AA',
+    'expiry_year' => 'Yıl',
+    'expiry_year_placeholder' => 'YY',
+    'cvv' => 'CVV',
+    'cvv_placeholder' => '000',
+    'pay_now' => 'Ödeme Yap',
+    'payment_summary' => 'Ödeme Özeti',
+    'order_number' => 'Sipariş No',
+    'amount' => 'Tutar',
+    'email' => 'E-posta',
+    'card_schema' => 'Kart Şeması',
+    'bank' => 'Banka',
+    'card_program' => 'Kart Programı',
+    'secure_note' => 'Kart bilgileriniz SSL ile PayTR altyapısına iletilir. Sipariş durumu callback sonrasında sisteminizde kesinleşir.',
+    'card_holder_preview' => 'Kart Sahibi',
+    'card_owner_preview_placeholder' => 'AD SOYAD',
+    'expires_preview' => 'Son Kullanma',
+    'card_brand_default' => 'KART',
+];

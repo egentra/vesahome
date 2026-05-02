@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'secure_payment' => 'دفع آمن',
+    'card_owner' => 'اسم حامل البطاقة',
+    'card_owner_placeholder' => 'الاسم الكامل',
+    'card_number' => 'رقم البطاقة',
+    'card_number_placeholder' => '0000 0000 0000 0000',
+    'expiry_month' => 'الشهر',
+    'expiry_month_placeholder' => 'MM',
+    'expiry_year' => 'السنة',
+    'expiry_year_placeholder' => 'YY',
+    'cvv' => 'CVV',
+    'cvv_placeholder' => '000',
+    'pay_now' => 'ادفع الآن',
+    'payment_summary' => 'ملخص الدفع',
+    'order_number' => 'رقم الطلب',
+    'amount' => 'المبلغ',
+    'email' => 'البريد الإلكتروني',
+    'card_schema' => 'شبكة البطاقة',
+    'bank' => 'البنك',
+    'card_program' => 'برنامج البطاقة',
+    'secure_note' => 'يتم إرسال بيانات بطاقتك إلى PayTR عبر SSL. يتم تأكيد الحالة النهائية للطلب في نظامك بعد callback.',
+    'card_holder_preview' => 'حامل البطاقة',
+    'card_owner_preview_placeholder' => 'الاسم الكامل',
+    'expires_preview' => 'تاريخ الانتهاء',
+    'card_brand_default' => 'بطاقة',
+];

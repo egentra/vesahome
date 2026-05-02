@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 48" role="img" aria-label="Dönmezler">
+  <title>DÖNMEZLER (Dark, Compact)</title>
+  <desc>Single-line compact logo for tight spaces like navbars on dark backgrounds.</desc>
+  <defs>
+    <style>
+      .accent { fill: #FFD200; }
+      .brand { fill: #FFFFFF; font: 800 34px Poppins, Inter, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; letter-spacing: 1px; }
+    </style>
+  </defs>
+
+  <!-- Yellow corner "L" -->
+  <path class="accent" d="M0 0h28v9H9v20H0z" />
+
+  <!-- Wordmark -->
+  <text class="brand" x="36" y="33">DÖNMEZLER</text>
+</svg>

@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'secure_payment' => 'Secure Payment',
+    'card_owner' => 'Card Holder',
+    'card_owner_placeholder' => 'Full Name',
+    'card_number' => 'Card Number',
+    'card_number_placeholder' => '0000 0000 0000 0000',
+    'expiry_month' => 'Month',
+    'expiry_month_placeholder' => 'MM',
+    'expiry_year' => 'Year',
+    'expiry_year_placeholder' => 'YY',
+    'cvv' => 'CVV',
+    'cvv_placeholder' => '000',
+    'pay_now' => 'Pay Now',
+    'payment_summary' => 'Payment Summary',
+    'order_number' => 'Order No',
+    'amount' => 'Amount',
+    'email' => 'Email',
+    'card_schema' => 'Card Scheme',
+    'bank' => 'Bank',
+    'card_program' => 'Card Program',
+    'secure_note' => 'Your card details are transmitted to PayTR over SSL. The final order status is confirmed in your system after callback.',
+    'card_holder_preview' => 'Card Holder',
+    'card_owner_preview_placeholder' => 'FULL NAME',
+    'expires_preview' => 'Expires',
+    'card_brand_default' => 'CARD',
+];

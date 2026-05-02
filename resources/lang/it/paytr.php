@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'secure_payment' => 'Pagamento Sicuro',
+    'card_owner' => 'Titolare della carta',
+    'card_owner_placeholder' => 'Nome e cognome',
+    'card_number' => 'Numero carta',
+    'card_number_placeholder' => '0000 0000 0000 0000',
+    'expiry_month' => 'Mese',
+    'expiry_month_placeholder' => 'MM',
+    'expiry_year' => 'Anno',
+    'expiry_year_placeholder' => 'AA',
+    'cvv' => 'CVV',
+    'cvv_placeholder' => '000',
+    'pay_now' => 'Paga ora',
+    'payment_summary' => 'Riepilogo pagamento',
+    'order_number' => 'N. ordine',
+    'amount' => 'Importo',
+    'email' => 'E-mail',
+    'card_schema' => 'Circuito carta',
+    'bank' => 'Banca',
+    'card_program' => 'Programma carta',
+    'secure_note' => 'I dati della carta vengono trasmessi a PayTR tramite SSL. Lo stato finale dell\'ordine viene confermato nel tuo sistema dopo il callback.',
+    'card_holder_preview' => 'Titolare',
+    'card_owner_preview_placeholder' => 'NOME COMPLETO',
+    'expires_preview' => 'Scadenza',
+    'card_brand_default' => 'CARTA',
+];
